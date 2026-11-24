@@ -56,10 +56,12 @@ uname -a
 
 **Meaning:** Displays system and kernel information.
 
-**Options** - `-a` = Display all available system information, such as
+**Options** 
+```
+`-a` = Display all available system information, such as
 kernel name, hostname, kernel release, version, machine architecture,
 and operating-system information where available.
-
+```
 ### `clear`
 
 **Syntax**
